@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "dashnet": {
+      "type": "http",
+      "url": "https://mcp.dashnet.ai/mcp"
+    }
+  }
+}
