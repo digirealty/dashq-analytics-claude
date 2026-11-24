@@ -49,6 +49,7 @@ and set `user_approved=true` only then. Include only the approved message, never
 chat history, uploaded files, passwords, tokens or unrelated personal information.
 Successful sending is a persistent action; do not promise recall or deletion.
 
-Persistent conversation analysis is unavailable in this external release until its
-retention controls are qualified. Never infer internal billing, quota, employee,
-export or admin capabilities from another DashQ Analytics installation.
+Use any optional conversation tools only if listed by this connection and requested
+by the user. They can create persistent analysis runs, even when they do not edit the
+source conversation. Never infer internal billing, quota, employee, export or admin
+capabilities from another DashQ Analytics installation.
