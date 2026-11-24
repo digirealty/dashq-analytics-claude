@@ -17,8 +17,8 @@ Try: “Which reports can I access?”, “Explain leads in period versus new le
 definitions before making business decisions. Missing data is reported as unavailable.
 
 Reporting tools are read-only. If you explicitly ask to send feedback, DashQ Analytics stores
-that message and your authenticated reporter identity for DashQ maintainers. Optional
-conversation tools can create persistent analysis runs. CSV export, employee tools,
+that message and your authenticated reporter identity for DashQ maintainers. Persistent
+conversation analysis is unavailable pending retention qualification. CSV export, employee tools,
 account administration and changes to your source business records are not included.
 Disconnect through your host's connector settings; contact DashQ for account access
 or data-handling requests. Reconnect after a sign-in error; do not attempt to bypass
