@@ -1,9 +1,9 @@
 {
   "name": "dashq-analytics",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Explore your authorized DashQ leasing reports and send approved feedback.",
   "author": {
-    "name": "DashQ",
+    "name": "DigiRealty Technologies Inc. (DashQ)",
     "email": "info@dashq.io",
     "url": "https://dashq.io"
   },
