@@ -29,5 +29,5 @@ an access denial or paste credentials into a prompt.
 [Terms](https://dashq.io/terms-of-service) ·
 [Support](mailto:info@dashq.io)
 
-This is a review candidate, not an approved public listing. Distribution licensing
-requires publisher approval; no open-source grant is made by this package.
+This is a review candidate, not an approved public listing. The [proprietary license](LICENSE)
+permits authorized use of the unmodified plugin; no open-source rights are granted.
