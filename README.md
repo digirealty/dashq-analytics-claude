@@ -27,7 +27,7 @@ an access denial or paste credentials into a prompt.
 [Setup and troubleshooting](https://docs.dashnet.ai/docs/dashq-data-mcp) ·
 [Privacy](https://dashq.io/privacy-policy) ·
 [Terms](https://dashq.io/terms-of-service) ·
-[Support](mailto:info@dashq.io)
+[Support](mailto:jawad@dashq.io)
 
 Directory publication is subject to approval. The [proprietary license](LICENSE)
 permits authorized use of the unmodified plugin; no open-source rights are granted.
