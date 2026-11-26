@@ -1,0 +1,23 @@
+{
+  "name": "dashq-analytics",
+  "version": "0.1.5",
+  "description": "Explore your authorized DashQ leasing reports and send approved feedback.",
+  "author": {
+    "name": "DigiRealty Technologies Inc. (DashQ)",
+    "email": "info@dashq.io",
+    "url": "https://dashq.io"
+  },
+  "homepage": "https://docs.dashnet.ai/docs/dashq-data-mcp",
+  "license": "LicenseRef-DashQ-Proprietary",
+  "keywords": [
+    "dashq",
+    "leasing",
+    "analytics"
+  ],
+  "displayName": "DashQ Analytics",
+  "icon": "./assets/dashq.svg",
+  "documentationUrl": "https://docs.dashnet.ai/docs/dashq-data-mcp",
+  "supportUrl": "https://docs.dashnet.ai/docs/dashq-data-mcp",
+  "privacyPolicyUrl": "https://dashq.io/privacy-policy",
+  "termsOfServiceUrl": "https://dashq.io/terms-of-service"
+}
