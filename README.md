@@ -2,32 +2,36 @@
 
 # DashQ Analytics
 
-DashQ Analytics helps authorized DashQ customers explore leasing activity using their own
-account's governed reports. Discover available reporting views, understand metric
-definitions, and ask bounded questions about leads, tours, applications and leases.
-Availability depends on your provisioned access and the reports enabled for you.
+Explore your DashQ leasing reports in Claude. Find the reports available to your
+account, understand metric definitions, and ask questions about leads, tours,
+applications and leases.
 
-In Claude, install the plugin for its external reporting skill, then connect DashQ Analytics
-on its Connectors tab and complete DashQ OAuth sign-in. No API key
-or credential pasted into chat is required. An existing DashQ account with external
-MCP access is required; installation does not create an account or grant data access.
+## Get connected
 
-Try: “Which reports can I access?”, “Explain leads in period versus new leads”, or
-“Summarize leasing activity for the last 30 days.” Inspect the returned period and
-definitions before making business decisions. Missing data is reported as unavailable.
+Install the DashQ Analytics plugin in Claude, connect DashQ Analytics, and sign in
+with your DashQ account. Your organization must have enabled access for your user.
+Contact [DashQ support](mailto:jawad@dashq.io) if you need access or help signing in.
 
-Reporting tools are read-only. If you explicitly ask to send feedback, DashQ Analytics stores
-that message and your authenticated reporter identity for DashQ maintainers. Conversation
-analysis, follow-up drafting, CSV export, employee tools, account administration and
-changes to your source business records are not included.
-Disconnect through your host's connector settings; contact DashQ for account access
-or data-handling requests. Reconnect after a sign-in error; do not attempt to bypass
-an access denial or paste credentials into a prompt.
+## Try it
+
+- "Which reports can I access?"
+- "Explain leads in period versus new leads."
+- "Summarize leasing activity for the last 30 days."
+
+Answers use the reports available to your account. Check the date range, metric
+definitions and any data limitations shown with each answer.
+
+## Your data and access
+
+Reporting is read-only and does not change your business records. If you explicitly
+ask to send feedback to DashQ, the message and your authenticated reporter identity
+are stored for DashQ maintainers. You can disconnect DashQ Analytics in Claude's
+connector settings. Contact support for access or data-handling requests.
 
 [Setup and troubleshooting](https://docs.dashnet.ai/docs/dashq-data-mcp) ·
 [Privacy](https://dashq.io/privacy-policy) ·
 [Terms](https://dashq.io/terms-of-service) ·
 [Support](mailto:jawad@dashq.io)
 
-Directory publication is subject to approval. The [proprietary license](LICENSE)
-permits authorized use of the unmodified plugin; no open-source rights are granted.
+Distributed under the [DashQ proprietary license](LICENSE), which permits authorized
+use of the unmodified plugin and grants no open-source rights.
