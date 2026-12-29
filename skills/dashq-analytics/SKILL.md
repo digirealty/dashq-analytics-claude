@@ -72,13 +72,21 @@ the access or coverage limit. Never reconstruct deposits from other reports.
 Use only fields verified in the live schema. Label Sales Demo data simulated.
 Never request bank credentials or show personal bank or card details.
 
-- For a statement line, match provider, currency, date and exact net. If there
-  are several matches, ask for the full reference. For a payment ID, use EXISTS
-  within payments so all other lines remain in the deposit.
-- Keep account, provider, currency and full reference together. Sum headers once.
+- Keep deposits separate even if a reference repeats or is missing. Check
+  account, provider, currency, date, sub-account and exact net. Resolve ties
+  with a payment ID before showing residents. Never guess a match.
+- Sum each header once. Search payment IDs with EXISTS within payments.
   Expand payments for a selected deposit. Show property subtotals, payment times,
-  calendar days to settlement, gross, posted fees and net. Check net against the
+  calendar days to settlement, gross, fees and net. Check net against the
   header. Divide total fees by total gross only when gross is nonzero.
+- When available, use settlement_source to distinguish a report from a
+  statement reconstruction. For statements, payment time comes from the
+  matched transaction. Use payments[].fee_source to show calculated fees
+  separately from reported fees. Count both sources once in totals.
+- Show the provider total with matched and review subtotals by currency using
+  reconciliation_status. Neither proves bank receipt. Show reconciliation_reason
+  when available and reconciliation_difference (deposit less identified net).
+  Never assign the difference to a resident or fee.
 - Expand network_breakdown separately, once per deposit. Compare network counts
   and net with the header. Never cross join the arrays or infer a resident's
   network from matching amounts. Empty means unavailable.
