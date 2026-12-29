@@ -83,6 +83,9 @@ Never request bank credentials or show personal bank or card details.
   statement reconstruction. For statements, payment time comes from the
   matched transaction. Use payments[].fee_source to show calculated fees
   separately from reported fees. Count both sources once in totals.
+- Include deposits marked review in totals. When available, show
+  reconciliation_status and reconciliation_difference (provider deposit less
+  identified payment nets). Never assign the difference to a resident or fee.
 - Expand network_breakdown separately, once per deposit. Compare network counts
   and net with the header. Never cross join the arrays or infer a resident's
   network from matching amounts. Empty means unavailable.
