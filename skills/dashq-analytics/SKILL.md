@@ -77,8 +77,12 @@ Never request bank credentials or show personal bank or card details.
   within payments so all other lines remain in the deposit.
 - Keep account, provider, currency and full reference together. Sum headers once.
   Expand payments for a selected deposit. Show property subtotals, payment times,
-  calendar days to settlement, gross, posted fees and net. Check net against the
+  calendar days to settlement, gross, fees and net. Check net against the
   header. Divide total fees by total gross only when gross is nonzero.
+- When available, use settlement_source to distinguish a report from a
+  statement reconstruction. For statements, payment time comes from the
+  matched transaction. Use payments[].fee_source to show calculated fees
+  separately from reported fees. Count both sources once in totals.
 - Expand network_breakdown separately, once per deposit. Compare network counts
   and net with the header. Never cross join the arrays or infer a resident's
   network from matching amounts. Empty means unavailable.
