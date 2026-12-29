@@ -72,10 +72,10 @@ the access or coverage limit. Never reconstruct deposits from other reports.
 Use only fields verified in the live schema. Label Sales Demo data simulated.
 Never request bank credentials or show personal bank or card details.
 
-- For a statement line, match provider, currency, date and exact net. If there
-  are several matches, ask for the full reference. For a payment ID, use EXISTS
-  within payments so all other lines remain in the deposit.
-- Keep account, provider, currency and full reference together. Sum headers once.
+- Keep deposits separate even if a reference repeats or is missing. Check
+  account, provider, currency, date, sub-account and exact net. Resolve ties
+  with a payment ID before showing residents. Never guess a match.
+- Sum each header once. Search payment IDs with EXISTS within payments.
   Expand payments for a selected deposit. Show property subtotals, payment times,
   calendar days to settlement, gross, fees and net. Check net against the
   header. Divide total fees by total gross only when gross is nonzero.
