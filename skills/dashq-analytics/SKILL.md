@@ -1,6 +1,6 @@
 ---
 name: dashq-analytics
-description: Explore authorized DashQ leasing reports, explain metrics, and compare leasing activity across periods, portfolios and communities using the external DashQ Analytics connection.
+description: Use DashQ Analytics to explain leasing metrics, compare activity across periods, portfolios and communities, and reconcile payment deposits when authorized.
 ---
 
 # DashQ Analytics for DashQ customers
@@ -19,7 +19,7 @@ Never request passwords, tokens or service-account credentials in the conversati
    live field names, types, date basis and join keys. Reuse verified metadata in
    this conversation while the scope and schema still match.
 2. Resolve the requested period and metric definition. State the period and timezone.
-   use runtime date context for relative dates. Ask only about material ambiguity.
+   Use runtime date context for relative dates. Ask only about material ambiguity.
 3. Use read-only `execute_sql` with explicit columns, bounded dates and limits.
    Aggregate early. Preserve authenticated scope in every query. Do not query other
    accounts, search for hidden datasets or broaden access after a denial.
@@ -64,6 +64,28 @@ Keep account and property identifiers in authorization/filter predicates and use
 or safe labels in client-facing output. Use the host's supported tables, charts and
 documents when useful, with results traceable to the query. The external MCP does
 not provide a CSV export tool: never fabricate a download link or promise one.
+
+## Reconcile a deposit
+
+Only use a settlement view discovered in this session. If unavailable, explain
+the access or coverage limit. Never reconstruct deposits from other reports.
+Use only fields verified in the live schema. Label Sales Demo data simulated.
+Never request bank credentials or show personal bank or card details.
+
+- For a statement line, match provider, currency, date and exact net. If there
+  are several matches, ask for the full reference. For a payment ID, use EXISTS
+  within payments so all other lines remain in the deposit.
+- Keep account, provider, currency and full reference together. Sum headers once.
+  Expand payments for a selected deposit. Show property subtotals, payment times,
+  calendar days to settlement, gross, posted fees and net. Check net against the
+  header. Divide total fees by total gross only when gross is nonzero.
+- Expand network_breakdown separately, once per deposit. Compare network counts
+  and net with the header. Never cross join the arrays or infer a resident's
+  network from matching amounts. Empty means unavailable.
+- Distinguish transfer, provider posting and provider payment times. None
+  confirms bank receipt. Keep matched chargebacks separate from original net.
+  Missing cases do not prove zero disputes. Cleared opening and closing balances
+  cannot answer questions about current holds or payments awaiting settlement.
 
 ## Errors and optional actions
 
